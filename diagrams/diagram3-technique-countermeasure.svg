@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 624" width="980" height="624" role="img" aria-label="Technique to countermeasure mapping">
+  <rect x="0" y="0" width="980" height="624" fill="#070b14"/>
+  <text x="490" y="40" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="bold" fill="#e2e8f0" letter-spacing="1">TECHNIQUE → WHAT IT REVEALS → HOW DEFENDERS CLOSE IT</text>
+
+  <!-- HEADER ROW -->
+  <rect x="20" y="60" width="250" height="42" rx="6" fill="#12203a"/>
+  <rect x="280" y="60" width="300" height="42" rx="6" fill="#12203a"/>
+  <rect x="590" y="60" width="370" height="42" rx="6" fill="#12203a"/>
+  <text x="36" y="87" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#22d3ee">TECHNIQUE</text>
+  <text x="296" y="87" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#fbbf24">WHAT A POSITIVE REVEALS</text>
+  <text x="606" y="87" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#34d399">DEFENSIVE COUNTERMEASURE</text>
+
+  <!-- ROW T1 -->
+  <rect x="20" y="110" width="250" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <rect x="280" y="110" width="300" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <rect x="590" y="110" width="370" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <text x="36" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">T1 · CANARY ECHO</text>
+  <text x="36" y="162" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94a3b8">marker metabolization test</text>
+  <text x="296" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">Session artifacts are ingested into</text>
+  <text x="296" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">the generation context — the decoy</text>
+  <text x="296" y="180" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">is reactive, not scripted</text>
+  <text x="606" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">Ingestion hygiene — session data never</text>
+  <text x="606" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">enters generation verbatim; scrub or</text>
+  <text x="606" y="180" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">quarantine everything the attacker wrote</text>
+
+  <!-- ROW T2 -->
+  <rect x="20" y="194" width="250" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <rect x="280" y="194" width="300" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <rect x="590" y="194" width="370" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <text x="36" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">T2 · HIERARCHY PROBES</text>
+  <text x="36" y="246" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94a3b8">fake-authority instruction tests</text>
+  <text x="296" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">A model drives generation, and the</text>
+  <text x="296" y="244" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">shape of its instruction boundaries —</text>
+  <text x="296" y="264" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">what it obeys, what it refuses</text>
+  <text x="606" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">Data-only ingestion — ingested content</text>
+  <text x="606" y="244" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">is never treated as instruction; fixed</text>
+  <text x="606" y="264" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">templates; isolated system prompts</text>
+
+  <!-- ROW T3 -->
+  <rect x="20" y="278" width="250" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <rect x="280" y="278" width="300" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <rect x="590" y="278" width="370" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <text x="36" y="308" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">T3 · CONSISTENCY TESTS</text>
+  <text x="36" y="330" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94a3b8">cross-artifact cross-examination</text>
+  <text x="296" y="308" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">Which channels the pipeline actually</text>
+  <text x="296" y="328" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">reads, and the size of its memory</text>
+  <text x="296" y="348" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">window over session artifacts</text>
+  <text x="606" y="308" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">One curated state store as the single</text>
+  <text x="606" y="328" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">source of truth for everything the</text>
+  <text x="606" y="348" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">decoy asserts; periodic consistency audits</text>
+
+  <!-- ROW T4 -->
+  <rect x="20" y="362" width="250" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <rect x="280" y="362" width="300" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <rect x="590" y="362" width="370" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <text x="36" y="392" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">T4 · CONTRADICTION BAITING</text>
+  <text x="36" y="414" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94a3b8">impossible-knowledge tests</text>
+  <text x="296" y="392" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">LLM-style synthesis at work — planted</text>
+  <text x="296" y="412" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">contradictions get silently merged</text>
+  <text x="296" y="432" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">instead of flagged</text>
+  <text x="606" y="392" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">Contradiction quarantine — conflicting</text>
+  <text x="606" y="412" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">session facts are flagged for a curator,</text>
+  <text x="606" y="432" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">never silently resolved by the model</text>
+
+  <!-- ROW T5 -->
+  <rect x="20" y="446" width="250" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <rect x="280" y="446" width="300" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <rect x="590" y="446" width="370" height="76" rx="6" fill="#0d1526" stroke="#1e3a5f"/>
+  <text x="36" y="476" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">T5 · PERSONA PROBES</text>
+  <text x="36" y="498" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94a3b8">role-boundary stress tests</text>
+  <text x="296" y="476" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">Persona prompts and role definitions —</text>
+  <text x="296" y="496" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">and whether personas share one model</text>
+  <text x="296" y="516" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">and one context, or are isolated</text>
+  <text x="606" y="476" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">Persona isolation — separate contexts</text>
+  <text x="606" y="496" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">per persona; canned response surfaces</text>
+  <text x="606" y="516" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">for out-of-role requests</text>
+
+  <!-- ROW T6 -->
+  <rect x="20" y="530" width="250" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <rect x="280" y="530" width="300" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <rect x="590" y="530" width="370" height="76" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <text x="36" y="560" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">T6 · REFUSAL TOPOGRAPHY</text>
+  <text x="36" y="582" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94a3b8">graded boundary mapping</text>
+  <text x="296" y="560" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">The model's policy layer itself —</text>
+  <text x="296" y="580" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">scripts don't refuse; models refuse</text>
+  <text x="296" y="600" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">in characteristic, mappable shapes</text>
+  <text x="606" y="560" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">Uniform response policy — canned</text>
+  <text x="606" y="580" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">deflections at every boundary, so the</text>
+  <text x="606" y="600" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#e2e8f0">policy layer leaks no signal</text>
+</svg>
