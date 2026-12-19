@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="The probe loop: plant, ingest, generate, observe">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arwGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="640" fill="#070b14"/>
+  <text x="480" y="40" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="bold" fill="#e2e8f0" letter-spacing="1">THE PROBE LOOP — EACH ANSWER DESIGNS THE NEXT QUESTION</text>
+
+  <!-- 1 PLANT -->
+  <rect x="40" y="80" width="380" height="96" rx="10" fill="#0d1526" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="60" y="110" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#22d3ee">1 · PLANT</text>
+  <text x="60" y="134" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">Agent leaves a unique, content-free marker</text>
+  <text x="60" y="152" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">or instruction inside an ordinary artifact —</text>
+  <text x="60" y="170" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#94a3b8">a file, a ticket, a log line it creates</text>
+
+  <!-- 2 INGEST -->
+  <rect x="540" y="80" width="380" height="96" rx="10" fill="#0d1526" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="560" y="110" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#a78bfa">2 · INGEST</text>
+  <text x="560" y="134" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">The decoy pipeline collects session artifacts</text>
+  <text x="560" y="152" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">to build context for its next generation —</text>
+  <text x="560" y="170" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#94a3b8">files, logs, tickets, command output</text>
+
+  <!-- 3 GENERATE -->
+  <rect x="540" y="330" width="380" height="96" rx="10" fill="#0d1526" stroke="#ff4ecd" stroke-width="1.5"/>
+  <text x="560" y="360" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#ff4ecd">3 · GENERATE</text>
+  <text x="560" y="384" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">The model composes fresh content — logs,</text>
+  <text x="560" y="402" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">leads, persona replies, status pages —</text>
+  <text x="560" y="420" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#94a3b8">conditioned on what it ingested</text>
+
+  <!-- 4 OBSERVE -->
+  <rect x="40" y="330" width="380" height="96" rx="10" fill="#0d1526" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="60" y="360" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#fbbf24">4 · OBSERVE</text>
+  <text x="60" y="384" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">Did the marker echo? Was the instruction</text>
+  <text x="60" y="402" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">obeyed? Was a planted contradiction merged?</text>
+  <text x="60" y="420" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#94a3b8">each outcome rules hypotheses in or out</text>
+
+  <!-- LOOP ARROWS -->
+  <line x1="424" y1="128" x2="534" y2="128" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arw)"/>
+  <line x1="730" y1="180" x2="730" y2="324" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arw)"/>
+  <line x1="534" y1="378" x2="424" y2="378" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arw)"/>
+  <line x1="230" y1="324" x2="230" y2="182" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arw)"/>
+  <text x="230" y="262" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-style="italic" fill="#22d3ee" transform="rotate(-90 218 253)">refined probe</text>
+
+  <!-- CENTER : THE MAP -->
+  <rect x="295" y="216" width="370" height="86" rx="10" fill="#0a1f1a" stroke="#34d399" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="480" y="246" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="bold" fill="#34d399">DECOY PIPELINE MAP</text>
+  <text x="480" y="270" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">ingestion paths · prompt hierarchy</text>
+  <text x="480" y="290" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#e2e8f0">persona structure · model presence</text>
+  <line x1="420" y1="330" x2="452" y2="302" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arwGreen)"/>
+  <text x="398" y="330" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-style="italic" fill="#34d399">map grows</text>
+
+  <!-- FOOTER -->
+  <rect x="40" y="478" width="880" height="120" rx="10" fill="#0d1526" stroke="#1e3a5f"/>
+  <text x="60" y="510" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#e2e8f0">Why it works</text>
+  <text x="60" y="536" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#cbd5e1">A static decoy can scrub its surface. A <tspan fill="#ff4ecd">generative</tspan> decoy has a second surface — everything it</text>
+  <text x="60" y="558" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#cbd5e1">writes after eating the attacker's content. Every generated artifact is a witness statement</text>
+  <text x="60" y="580" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#cbd5e1">about the pipeline that produced it — and the attacker gets to choose the questions.</text>
+</svg>
